@@ -148,6 +148,6 @@ Usa el botón de la sección de inicio rápido.
 
 ---
 
-*Cyberpunk 2077 · Actualizado 2026-12-31 · Compartido bajo licencia MIT*
+*Cyberpunk 2077 · Actualizado 2027-01-01 · Compartido bajo licencia MIT*
 
-<!-- last reviewed 2026-12-31 -->
+<!-- last reviewed 2027-01-01 -->
